@@ -1,0 +1,16 @@
+ticker,company_name,current_price,pe_ratio,high_52w,low_52w,sector
+TCS.NS,Tata Consultancy Services Ltd,3950.50,29.40,4585.00,3313.00,Information Technology
+INFY.NS,Infosys Limited,1545.20,24.15,1991.00,1358.35,Information Technology
+RELIANCE.NS,Reliance Industries Ltd,1265.80,25.60,1608.80,1150.00,Energy & Petrochemicals
+HDFCBANK.NS,HDFC Bank Limited,1742.60,18.85,1794.00,1363.55,Financial Services
+ICICIBANK.NS,ICICI Bank Limited,1285.30,17.40,1360.00,980.00,Financial Services
+SBIN.NS,State Bank of India,815.40,10.75,912.00,580.00,Financial Services
+BHARTIARTL.NS,Bharti Airtel Limited,1652.00,55.20,1779.00,950.00,Telecommunications
+ITC.NS,ITC Limited,472.10,26.10,528.00,399.30,Consumer Goods
+LT.NS,Larsen & Toubro Limited,3580.00,33.90,3948.00,3000.00,Construction & Engineering
+TATAMOTORS.NS,Tata Motors Limited,822.50,11.20,1179.00,670.00,Automobile
+WIPRO.NS,Wipro Limited,560.25,22.80,580.00,375.00,Information Technology
+HINDUNILVR.NS,Hindustan Unilever Ltd,2420.00,53.40,3035.00,2170.00,Consumer Goods
+ASIANPAINT.NS,Asian Paints Limited,2510.00,51.20,3422.00,2450.00,Consumer Goods
+BAJFINANCE.NS,Bajaj Finance Limited,6890.00,28.50,7850.00,6160.00,Financial Services
+
