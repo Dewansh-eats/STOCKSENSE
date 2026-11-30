@@ -180,6 +180,16 @@ streamlit run app.py
 ```
 The application will open automatically at `http://localhost:8501`.
 
+### Deploy a public demo
+
+StockSense is a Streamlit app and needs a Python app host (GitHub Pages cannot run it). Deploy the repository on [Streamlit Community Cloud](https://share.streamlit.io/):
+
+1. Sign in with GitHub and choose **Create app**.
+2. Select `Dewansh-eats/STOCKSENSE`, branch `main`, and entrypoint `app.py`.
+3. Choose a public app URL and deploy.
+
+The app's demo login is shown below. It uses fictional portfolio data and is intended for demonstration only. Do not enter real financial or account information.
+
 ### 4. Pre-Seeded Demo Account
 For rapid grading and examination, the database is pre-seeded with:
 - **Email:** `demo@stocksense.in`
